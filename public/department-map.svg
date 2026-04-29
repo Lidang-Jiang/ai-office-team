@@ -1,0 +1,66 @@
+<svg width="980" height="560" viewBox="0 0 980 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="980" height="560" fill="#F8FAFC"/>
+  <rect x="34" y="34" width="912" height="492" rx="18" fill="#FFFFFF" stroke="#D8DEE9" stroke-width="2"/>
+  <rect x="400" y="230" width="180" height="96" rx="14" fill="#EEF4FF" stroke="#2563EB" stroke-width="3"/>
+  <text x="490" y="272" text-anchor="middle" fill="#172033" font-family="Arial, sans-serif" font-size="24" font-weight="700">综合行政部</text>
+  <text x="490" y="303" text-anchor="middle" fill="#2563EB" font-family="Arial, sans-serif" font-size="18" font-weight="700">Hermes Agent</text>
+
+  <g stroke="#98A2B3" stroke-width="3">
+    <path d="M400 276H248"/>
+    <path d="M580 276H732"/>
+    <path d="M490 230V142"/>
+    <path d="M490 326V418"/>
+    <path d="M432 230L286 144"/>
+    <path d="M548 230L694 144"/>
+    <path d="M432 326L286 414"/>
+    <path d="M548 326L694 414"/>
+  </g>
+
+  <g>
+    <rect x="88" y="228" width="160" height="96" rx="14" fill="#ECFDF3" stroke="#0F766E" stroke-width="2"/>
+    <text x="168" y="270" text-anchor="middle" fill="#0F766E" font-family="Arial, sans-serif" font-size="20" font-weight="700">前台访客</text>
+    <text x="168" y="299" text-anchor="middle" fill="#475467" font-family="Arial, sans-serif" font-size="15">接待 · 门禁 · 路线</text>
+  </g>
+
+  <g>
+    <rect x="732" y="228" width="160" height="96" rx="14" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
+    <text x="812" y="270" text-anchor="middle" fill="#7C3AED" font-family="Arial, sans-serif" font-size="20" font-weight="700">会议保障</text>
+    <text x="812" y="299" text-anchor="middle" fill="#475467" font-family="Arial, sans-serif" font-size="15">场地 · 茶歇 · 纪要</text>
+  </g>
+
+  <g>
+    <rect x="410" y="70" width="160" height="72" rx="14" fill="#F0FDF4" stroke="#15803D" stroke-width="2"/>
+    <text x="490" y="101" text-anchor="middle" fill="#15803D" font-family="Arial, sans-serif" font-size="19" font-weight="700">采购资产</text>
+    <text x="490" y="126" text-anchor="middle" fill="#475467" font-family="Arial, sans-serif" font-size="14">库存 · 台账</text>
+  </g>
+
+  <g>
+    <rect x="410" y="418" width="160" height="72" rx="14" fill="#FFF7ED" stroke="#B45309" stroke-width="2"/>
+    <text x="490" y="449" text-anchor="middle" fill="#B45309" font-family="Arial, sans-serif" font-size="19" font-weight="700">通知公文</text>
+    <text x="490" y="474" text-anchor="middle" fill="#475467" font-family="Arial, sans-serif" font-size="14">公告 · 周报</text>
+  </g>
+
+  <g>
+    <rect x="120" y="88" width="166" height="74" rx="14" fill="#FFF1F2" stroke="#BE123C" stroke-width="2"/>
+    <text x="203" y="120" text-anchor="middle" fill="#BE123C" font-family="Arial, sans-serif" font-size="19" font-weight="700">报销合规</text>
+    <text x="203" y="145" text-anchor="middle" fill="#475467" font-family="Arial, sans-serif" font-size="14">发票 · 预算</text>
+  </g>
+
+  <g>
+    <rect x="694" y="88" width="166" height="74" rx="14" fill="#F1F5F9" stroke="#334155" stroke-width="2"/>
+    <text x="777" y="120" text-anchor="middle" fill="#334155" font-family="Arial, sans-serif" font-size="19" font-weight="700">行政督办</text>
+    <text x="777" y="145" text-anchor="middle" fill="#475467" font-family="Arial, sans-serif" font-size="14">负责人 · 截止</text>
+  </g>
+
+  <g>
+    <rect x="120" y="396" width="166" height="74" rx="14" fill="#EEF4FF" stroke="#2563EB" stroke-width="2"/>
+    <text x="203" y="428" text-anchor="middle" fill="#2563EB" font-family="Arial, sans-serif" font-size="19" font-weight="700">资源排期</text>
+    <text x="203" y="453" text-anchor="middle" fill="#475467" font-family="Arial, sans-serif" font-size="14">会议室 · 物料</text>
+  </g>
+
+  <g>
+    <rect x="694" y="396" width="166" height="74" rx="14" fill="#F8FAFC" stroke="#64748B" stroke-width="2"/>
+    <text x="777" y="428" text-anchor="middle" fill="#334155" font-family="Arial, sans-serif" font-size="19" font-weight="700">服务标准</text>
+    <text x="777" y="453" text-anchor="middle" fill="#475467" font-family="Arial, sans-serif" font-size="14">模板 · 规范</text>
+  </g>
+</svg>
